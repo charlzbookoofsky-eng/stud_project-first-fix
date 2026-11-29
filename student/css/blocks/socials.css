@@ -1,0 +1,9 @@
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  list-style-type: none;
+  justify-content: center;
+  gap: 30px 72px;
+  margin: 0;
+  padding: 0;
+}
